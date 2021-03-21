@@ -6,7 +6,7 @@
 
 Należny mieć zainstalowanego ros-a 2 i pakiet colcon oraz curtsies.
 
-aby zbudować projekt należy wpisać komendę:
+aby zbudować projekt należy wpisać komendę: 
 colcon build paka wezel1
 
 natomiast żeby uruchomić węzeł komunikacyjny jak i węzeł z wizualizacją poprzez plik uruchomieniowy należy wpisać:
