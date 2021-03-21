@@ -1,5 +1,7 @@
 # **Dokumentacja zadania 1 - wprowadzenie do ROS 2**
 
+### [Dokumentacja Lab 1](https://github.com/pw-eiti-anro-21l/kobylecki_palczuk/wiki/Lab-1)
+
 Węzeł komunikacyjny używa biblioteki 'curtsies'. Komunikacja z wizualizacją odbywa się poprzez zależność Publisher - Subscriber. Publisher w tym węźle publikuje wiadomości w temacie '/turtle1/cmd_vel'.
 
 # **Pliki źródłowe:**
