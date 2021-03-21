@@ -18,7 +18,9 @@ Aby zbudować projekt należy w terminalu, który jest zsourcowany do ROSa, wpis
 
 `colcon build --packages-select paka`
 
-natomiast żeby uruchomić węzeł komunikacyjny, jak i węzeł z wizualizacją poprzez plik launch, należy wpisać (będąc nadal w tym samym folderze):
+Następnie należy przenieść plik launch.py z folderu `paka` do nowoutworzonego folderu `install/paka/share/paka`.
+
+Aby uruchomić węzeł komunikacyjny, jak i węzeł z wizualizacją poprzez plik launch, należy wpisać (będąc nadal w tym samym folderze):
 
 `ros2 launch paka launch.py`.
 
