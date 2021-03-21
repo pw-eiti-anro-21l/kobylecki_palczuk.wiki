@@ -10,4 +10,5 @@ aby zbudować projekt należy wpisać komendę:
 colcon build paka wezel1
 
 natomiast żeby uruchomić węzeł komunikacyjny jak i węzeł z wizualizacją poprzez plik uruchomieniowy należy wpisać:
+
 ros2 launch paka launch.py
