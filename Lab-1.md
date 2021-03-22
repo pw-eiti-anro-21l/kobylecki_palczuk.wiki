@@ -8,7 +8,7 @@ Najważniejszym plikiem jest 'wezel1.py', który jest węzłem komunikacyjnym, a
 
 Zawiera on klasę będącą węzłem sterującym o nazwie 'KeyboardControls'. Posiada ona, jak i cały węzeł, dostępne parametry, które definiują, którymi klawiszami steruje się żółwiem wewnątrz wizualizacji turtlesim. Parametry te posiadają samo-tłumaczące się nazwy (`up`, `down`, `left`, `right` oraz `stop`). Parametr `stop` odpowiada za przerwanie aktualnie wykonywanej czynności.
 
-Drugim napisanym przez nas plikiem jest plik launch.py służący do uruchamiania węzłów wezel1 oraz turtlesim_node jednocześnie, aby użytkownik nie był zmuszony do ręcznego uruchamiania każdego węzła z osobna.
+Drugim napisanym przez nas plikiem jest plik launch.py, służący do uruchamiania węzłów wezel1 oraz turtlesim_node jednocześnie, aby użytkownik nie był zmuszony do ręcznego uruchamiania każdego węzła z osobna.
 
 # **Instrukcja obsługi:**
 
