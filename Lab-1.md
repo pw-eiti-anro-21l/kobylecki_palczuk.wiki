@@ -16,13 +16,13 @@ Należny posiadać zainstalowanego ROSa 2 i pakiet 'colcon' oraz bibliotekę 'cu
 
 Aby zbudować projekt należy w terminalu, który jest zsourcowany do ROSa, wpisać komendę w folderze nadrzędnym względem folderu kobylecki_palczuk:
 
-`colcon build --packages-select paka`
+`colcon build --packages-select lab1`
 
-Następnie należy przenieść plik launch.py z folderu `kobylecki_palczuk` do nowoutworzonego folderu `install/paka/share/paka`.
+Następnie należy przenieść plik launch.py z folderu `kobylecki_palczuk` do nowoutworzonego folderu `install/lab1/share/lab1`.
 
 Aby uruchomić węzeł komunikacyjny, jak i węzeł z wizualizacją poprzez plik launch, należy wpisać (będąc nadal w tym samym folderze):
 
-`ros2 launch paka launch.py`.
+`ros2 launch lab1 launch.py`.
 
 Klawisze służące do sterowania wizualizacją można zmienić zmieniając parametry węzła sterowania poprzez wpisanie komendy:
 
