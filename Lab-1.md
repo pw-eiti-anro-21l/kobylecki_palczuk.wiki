@@ -26,7 +26,7 @@ Aby uruchomić węzeł komunikacyjny, jak i węzeł z wizualizacją poprzez plik
 
 Klawisze służące do sterowania wizualizacją można zmienić zmieniając parametry węzła sterowania poprzez wpisanie komendy:
 
-`ros2 param set /keyboard_controls <nazwa parametru> <wartość parametru>`
+`ros2 param set /wezel1 <nazwa parametru> <wartość parametru>`
 
 natomiast żeby zapoznać się z nazwami parametrów wystarczy uruchomić komendę:
 
