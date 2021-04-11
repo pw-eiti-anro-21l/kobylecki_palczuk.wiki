@@ -5,13 +5,13 @@ Naszym zadaniem było przygotować nieruchomy i ruchomy model robota w postaci p
 # **Pliki źródłowe:**
 
 Pliki urdf:
-* bogson_fixed.urdf.xacro.xml
-* bogson_move.urdf.xacro.xml
+* _bogson_fixed.urdf.xacro.xml_
+* _bogson_move.urdf.xacro.xml_
 
 Pliki roslaunch:
-* rviz_launch.py
-* wezel2_launch.py
-* joint_launch.py
+* _rviz_launch.py_
+* _wezel2_launch.py_
+* _joint_launch.py_
 
 # **Instrukcja obsługi:**
 
