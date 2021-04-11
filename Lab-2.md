@@ -16,6 +16,14 @@ Pliki roslaunch:
 Pliki z danymi:
 * _DH.yaml_
 
+# **Struktura programu:**
+
+*_dla uruchomionej części statycznej robota
+![](https://imgur.com/a/QEDoyiT)
+
+*_dla uruchomionej części mobilnej robota
+![](https://imgur.com/a/jQAlguB)
+
 # **Instrukcja obsługi:**
 
 Aby uruchomić wizualizację należy użyć komendy budującej pakiet lab2:
