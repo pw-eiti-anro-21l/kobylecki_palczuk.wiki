@@ -1,6 +1,6 @@
 # **Dokumentacja zadania 2 - modelowanie i wizualizacja manipulatora**
 
-Do uzupełnienia
+Naszym zadaniem było przygotować nieruchomy i ruchomy model robota w postaci pojedynczego ramienia, odpowiednich plików uruchomieniowych oraz węzłów sterujących robotem.
 
 # **Pliki źródłowe:**
 
