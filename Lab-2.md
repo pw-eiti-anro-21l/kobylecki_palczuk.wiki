@@ -13,13 +13,16 @@ Pliki roslaunch:
 * _wezel2_launch.py_
 * _joint_launch.py_
 
+Pliki z danymi:
+* _DH.yaml_
+
 # **Instrukcja obsługi:**
 
-aby włączyć wizualizację należy użyć komendy budującej pakiety:
+Aby uruchomić wizualizację należy użyć komendy budującej pakiet lab2:
 
 `colcon build --symlink-install --select-packages lab2`
 
-a następnie uruchomić program uruchomieniowy do wizualizacji komendą:
+a następnie aktywować program uruchomieniowy służący do wizualizacji komendą:
 
 `ros2 launch lab2 rviz_launch.py`
 
@@ -27,12 +30,12 @@ Następnie aby uruchomić robota w wersji statycznej, nieruchomej należy wpisa�
 
 `ros2 launch lab2 wezel2_launch.py`
 
-W już wcześniej otwartym programie RViz powinien pokazać się nieruchomy robot. Natomiast aby uruchomić ruchomy model robota należy najpierw wyłączyć komendę proces wywołany ostatnią komendą, tzn:
+W już wcześniej otwartym programie Rviz powinien pokazać się nieruchomy robot. Natomiast, aby uruchomić ruchomy model robota, należy najpierw wyłączyć proces wywołany ostatnią komendą, tzn:
 
 `ros2 launch lab2 wezel2_launch.py`
 
-Można to zrobić kombinacją klawiszy `Ctrl + C` W tej konsoli należny wpisać komendę:
+Można to zrobić kombinacją klawiszy `Ctrl + C` Następnie należy wpisać komendę:
 
 `ros2 launch lab2 joint_launch.py`
 
-Teraz w programie RViz powinien pokazać się ruszający się robot. Aby wszystko wyłączyć należny wyłączyć wszystkie procesy uruchomione wcześniej. 
+Teraz w programie RViz powinien pokazać się ruszający się robot. Aby wszystko wyłączyć należy wymusić zamknięcie wszystkich procesów uruchomionych wcześniej.
