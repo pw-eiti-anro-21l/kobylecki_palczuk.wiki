@@ -17,7 +17,7 @@ Pliki roslaunch:
 
 aby włączyć wizualizację należy użyć komendy budującej pakiety:
 
-`colcon build`
+`colcon build --symlink-install --select-packages lab2`
 
 a następnie uruchomić program uruchomieniowy do wizualizacji komendą:
 
