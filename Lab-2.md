@@ -4,7 +4,14 @@ Do uzupełnienia
 
 # **Pliki źródłowe:**
 
-Do uzupełnienia
+Pliki urdf:
+bogson_fixed.urdf.xacro.xml
+bogson_move.urdf.xacro.xml
+
+Pliki roslaunch:
+rviz_launch.py
+wezel2_launch.py
+joint_launch.py
 
 # **Instrukcja obsługi:**
 
