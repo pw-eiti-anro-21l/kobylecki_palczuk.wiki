@@ -18,10 +18,10 @@ Pliki z danymi:
 
 # **Struktura programu:**
 
-*_dla uruchomionej części statycznej robota
+*_dla uruchomionej części statycznej robota_
 ![](https://imgur.com/a/QEDoyiT)
 
-*_dla uruchomionej części mobilnej robota
+*_dla uruchomionej części mobilnej robota_
 ![](https://imgur.com/a/jQAlguB)
 
 # **Instrukcja obsługi:**
