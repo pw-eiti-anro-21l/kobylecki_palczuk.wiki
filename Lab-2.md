@@ -22,7 +22,7 @@ Pliki z danymi:
 ![](https://imgur.com/a/QEDoyiT)
 
 *_dla uruchomionej części mobilnej robota_
-![](https://imgur.com/a/jQAlguB)
+![](https://imgur.com/v3wz37a)
 
 # **Instrukcja obsługi:**
 
