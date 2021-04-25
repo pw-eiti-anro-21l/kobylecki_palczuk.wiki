@@ -1,6 +1,6 @@
 # **Dokumentacja zadania 3 - kinematyka prosta**
 
-Naszym zadaniem było napisać węzeł ros2 rozwiązujący zadanie kinematyki prostej. 
+Naszym zadaniem było napisać węzeł ros2 rozwiązujący zadanie kinematyki prostej z użyciem biblioteki KDL oraz bez użycia tejże. Węzły miały komunikować się z rvizem przez topic PoseStamped.
 
 # **Pliki źródłowe:**
 
@@ -12,6 +12,7 @@ Pliki launch:
 * _kdl_launch.py_
 * _nonkdl_launch.py_
 * _rviz_launch.py_
+* _joints_launch.py_ - plik z lab2 służący za punkt odniesienia
 
 Pliki urdf:
 
@@ -35,13 +36,13 @@ Pliki z danymi:
 Najpierw budujemy projekt komendą:
 `colcon build`
 
-Odpalamy RViz-a poprzez komendę:
+Uruchamiamy RViz-a poprzez komendę:
 `ros2 launch lab3 rviz_launch.py`
 
-Teraz trzeba wybrać jaką wersję chcemy uruchomić:
+Teraz trzeba wybrać, jaką wersję chcemy uruchomić:
 
-* Jeżeli NONDKL to wpisujemy komendę:
+* Jeżeli NONDKL, to wpisujemy komendę:
 `ros2 launch lab3 nonkdl_launch.py`
 
-* Jeżeli DKL to wpisujemy komendę:
+* Jeżeli DKL, to wpisujemy komendę:
 `ros2 launch lab3 rviz_launch.py`
