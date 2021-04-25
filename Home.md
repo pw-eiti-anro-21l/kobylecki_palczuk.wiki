@@ -4,6 +4,8 @@
 
 ### [Dokumentacja zadania 2 - modelowanie i wizualizacja manipulatora](https://github.com/pw-eiti-anro-21l/kobylecki_palczuk/wiki/Lab-2)
 
+### [Dokumentacja zadania 3 - kinematyka prosta](https://github.com/pw-eiti-anro-21l/kobylecki_palczuk/wiki/Lab-3)
+
 Autorzy:
 * Mateusz Palczuk (TauTheLepton)
 * Tymon Kobylecki (tymwitko)
