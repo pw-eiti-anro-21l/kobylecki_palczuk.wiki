@@ -35,6 +35,6 @@ Najpierw budujemy projekt komendą:
 `colcon build`
 
 Uruchamiamy RViz-a poprzez komendę:
-`ros2 launch lab4 rviz_launch.py`
+`ros2 launch lab4 kdl_launch.py`
 
 **TODO**
