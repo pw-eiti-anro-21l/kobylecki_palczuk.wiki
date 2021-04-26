@@ -6,6 +6,8 @@
 
 ### [Dokumentacja zadania 3 - kinematyka prosta](https://github.com/pw-eiti-anro-21l/kobylecki_palczuk/wiki/Lab-3)
 
+### [Dokumentacja zadania 4 - interpolacja ruchu](https://github.com/pw-eiti-anro-21l/kobylecki_palczuk/wiki/Lab-4)
+
 Autorzy:
 * Mateusz Palczuk (TauTheLepton)
 * Tymon Kobylecki (tymwitko)
