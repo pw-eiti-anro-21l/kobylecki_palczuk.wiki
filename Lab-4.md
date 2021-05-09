@@ -62,7 +62,7 @@ Pozycja końcowa po uruchomieniu komendy `ros2 service call /oint_control_srv la
 
 ![](https://i.imgur.com/Qk3dtp9.png)
 
-## **Przebiegi pozycji jointa lub punktu**
+# **Przebiegi pozycji jointa lub punktu**
 Przebieg pozycji wybranego jointa/punktu w czasie (wszystkie przebiegi będą miały ten sam kształt, jedynie z ewentualną różnicą w skali zależnej od parametrów pozycji oraz czasu):
 * linear
 
