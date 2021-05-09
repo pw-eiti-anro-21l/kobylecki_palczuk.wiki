@@ -48,6 +48,7 @@ Po uruchomieniu systemu można sterować wybranym układem w kolejnej karcie ter
 Pozycja wyjściowa manipulatora
 https://i.imgur.com/sMeDfTe.png
 Pozycja końcowa po uruchomieniu komendy `ros2 service call /jint_control_srv lab4_srv/srv/JintControlSrv "{p1: 1.0, p2: 1.0, p3: 1.0, time: 1.0, meth: ______}"` oraz upływie ustalonego czasu równego 10 sekund - metoda nie jest istotna w kwestii pozycji końcowej:
+
 https://i.imgur.com/B7d6UiT.png
 
 ## **Oint**
@@ -58,6 +59,9 @@ https://i.imgur.com/Qk3dtp9.png
 ## **Przebiegi pozycji jointa lub punktu**
 Przebieg pozycji wybranego jointa/punktu w czasie (wszystkie przebiegi będą miały ten sam kształt, jedynie z ewentualną różnicą w skali zależnej od parametrów pozycji oraz czasu):
 * linear
+
 https://i.imgur.com/trbHcka.png
+
 * spline
+
 https://i.imgur.com/PX5pqDK.png
