@@ -4,30 +4,26 @@
 
 # **Pliki źródłowe:**
 
-* _KDL_DKIN.py_
-* _NONKDL_DKIN.py_
+* _jint.py_
+* _oint.py_
 
 Pliki launch:
 
-* _kdl_launch.py_
-* _nonkdl_launch.py_
+* _jint_launch.py_
+* _oint_launch.py_
 * _rviz_launch.py_
-* _joints_launch.py_ - plik z lab2 służący za punkt odniesienia
 
 Pliki urdf:
 
-* _bogson_fixed.urdf.xacro.xml_
-* _bogson_move.urdf.xacro.xml_
+* _bogson_move.urdf.xacro.xml_ - dla robota z poprzednich laboratoriów
 
 Pliki z danymi:
 
-* _DH.yaml_
-
-**TODO**
+* _DH.yaml_ - dla robota z poprzednich laboratoriów
 
 # **Struktura programu:**
 
-**TODO**
+
 
 # **Instrukcja obsługi:**
 
