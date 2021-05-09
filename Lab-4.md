@@ -23,7 +23,9 @@ Pliki z danymi:
 
 # **Struktura programu:**
 
+* _Dla jint_
 
+* _Dla oint_
 
 # **Instrukcja obsługi:**
 
@@ -33,4 +35,9 @@ Najpierw budujemy projekt komendą:
 Uruchamiamy RViz-a poprzez komendę:
 `ros2 launch lab4 kdl_launch.py`
 
-**TODO**
+Następnie należy wybrać, czy w drugiej karcie terminala uruchomić wersję z węzłem jint, czy też oint, używając odpowiednio komend:
+* `ros2 launch lab4 jint_launch.py`
+* `ros2 launch lab4 oint_launch.py`
+
+Po uruchomieniu systemu można sterować wybranym układem w kolejnej karcie terminala za pomocą wybranej z następujących komend:
+* dla jint - `ros2 service call /jint_control_srv lab4_srv/srv/JintControlSrv "{p1: _._, p2: _._, p3: _._, time: _._, meth: ______}"` (gdzie użytkownik powinien pod "_" podstawić swoje docelowe współrzędne, czas oraz metodę interpolacji.
