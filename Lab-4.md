@@ -33,15 +33,15 @@ Najpierw budujemy projekt komendą:
 `colcon build`
 
 Uruchamiamy RViz-a poprzez komendę:
-`ros2 launch lab4 kdl_launch.py`
+`ros2 launch lab4 rviz_launch.py`
 
 Następnie należy wybrać, czy w drugiej karcie terminala uruchomić wersję z węzłem jint, czy też oint, używając odpowiednio komend:
 * `ros2 launch lab4 jint_launch.py`
 * `ros2 launch lab4 oint_launch.py`
 
 Po uruchomieniu systemu można sterować wybranym układem w kolejnej karcie terminala za pomocą wybranej z następujących komend:
-* dla jint - `ros2 service call /jint_control_srv lab4_srv/srv/JintControlSrv "{p1: _._, p2: _._, p3: _._, time: _._, meth: ______}"` (gdzie użytkownik powinien pod "_" podstawić swoje docelowe współrzędne, czas oraz metodę interpolacji - linear/spline.)
-* dla oint - `ros2 service call /oint_control_srv lab4_srv/srv/OintControlSrv "{xx: _._, yy: _._, zz: _._, time: _._, meth: ______}"` (gdzie użytkownik powinien pod "_" podstawić swoje docelowe współrzędne, czas oraz metodę interpolacji - linear/spline.)
+* dla jint - `ros2 service call /jint_control_srv lab4_srv/srv/JintControlSrv "{p1: _._, p2: _._, p3: _._, time: _._, meth: ______}"` (gdzie użytkownik powinien pod "_" podstawić swoje docelowe nastawy kolejnych stawów robota, czas oraz metodę interpolacji - linear/spline.)
+* dla oint - `ros2 service call /oint_control_srv lab4_srv/srv/OintControlSrv "{xx: _._, yy: _._, zz: _._, roll: _._, pitch: _._, yaw: _._, time: _._, meth: ______}"` (gdzie użytkownik powinien pod "_" podstawić swoje docelowe współrzędne położenia i orientacji, czas oraz metodę interpolacji - linear/spline.)
 
 # **Faza testów**
 ## **Jint**
