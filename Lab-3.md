@@ -45,4 +45,4 @@ Teraz trzeba wybrać, jaką wersję chcemy uruchomić:
 `ros2 launch lab3 nonkdl_launch.py`
 
 * Jeżeli DKL, to wpisujemy komendę:
-`ros2 launch lab3 rviz_launch.py`
+`ros2 launch lab3 kdl_launch.py`
