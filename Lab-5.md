@@ -9,12 +9,11 @@ Naszym zadaniem było przygotować węzeł ikin odpowiadający za odwrotną kine
 
 Pliki launch:
 
-* _ikin_launch.py_
-* _oint_launch.py_
+* _ikin_oint_launch.py_
 * _rviz_launch.py_
 
 # **Struktura programu:**
-
+![](https://i.imgur.com/O57LKZ8.png)
 
 # **Instrukcja obsługi:**
 
@@ -24,9 +23,8 @@ Najpierw budujemy projekt komendą:
 Uruchamiamy RViz-a poprzez komendę:
 `ros2 launch lab5 rviz_launch.py`
 
-Następnie należy uruchomić komendy z węzłem ikin oraz oint, używając odpowiednio komend:
-* `ros2 launch lab5 ikin_launch.py`
-* `ros2 launch lab5 oint_launch.py`
+Następnie należy uruchomić komendy z węzłem ikin oraz oint, używając komendy:
+* `ros2 launch lab5 ikin_oint_launch.py`
 
 Po uruchomieniu systemu można sterować końcówką układu w kolejnej karcie terminala za pomocą następującej komendy:
-* `ros2 service call /oint_control_srv lab5_srv/srv/OintControlSrv "{aa: _._, bb: _._, zz: _._, time: _._, meth: ______, shape: ______}"` (gdzie użytkownik powinien pod "_" podstawić swoje docelowe współrzędne położenia i orientacji, czas oraz metodę interpolacji - linear/spline.)
+* `ros2 run lab5 ocmd`, po wpisaniu której można system czeka na parametry prostokąta lub elipsy
