@@ -8,6 +8,8 @@
 
 ### [Dokumentacja zadania 4 - interpolacja ruchu](https://github.com/pw-eiti-anro-21l/kobylecki_palczuk/wiki/Lab-4)
 
+### [Dokumentacja zadania 5 - kinematyka odwrotna](https://github.com/pw-eiti-anro-21l/kobylecki_palczuk/wiki/Lab-5)
+
 Autorzy:
 * Mateusz Palczuk (TauTheLepton)
 * Tymon Kobylecki (tymwitko)
