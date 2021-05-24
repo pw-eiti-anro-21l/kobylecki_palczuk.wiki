@@ -38,12 +38,20 @@ Aby zamiast prostokąta lub elipsy zadać jeden punkt docelowy, należy wpisać 
 
 # **Marker:**
 
-Demonstracja:
+### Demonstracja:
 
 ![](https://media.discordapp.net/attachments/634479654245236736/846313956900339722/190360375_2532857213690333_2518513969296475085_n.png)
 
-Wyprowadzenie kątów:
+# **Wyprowadzenie kątów:**
 
-![wyprowadzenie1](https://media.discordapp.net/attachments/634479654245236736/846323432852422656/DSC_2215.JPG?width=1202&height=676)
+### Ostatnie 2 człony ramienia:
 
-![wyprowadzenie2](https://media.discordapp.net/attachments/634479654245236736/846323455905234944/DSC_2214.JPG?width=1202&height=676)
+![wyprowadzenie1](https://cdn.discordapp.com/attachments/634479654245236736/846327550526750730/20210524_120050.JPG)
+
+### Gamma (oznaczona jako theta w kodzie) (dl = length):
+
+![wyprowadzenie2](https://cdn.discordapp.com/attachments/634479654245236736/846327549758799882/20210524_120116.JPG)
+
+### Wzory:
+
+![wyprowadzenie3](https://cdn.discordapp.com/attachments/634479654245236736/846327550892179486/20210524_120208.JPG)
