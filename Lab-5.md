@@ -39,4 +39,11 @@ Aby zamiast prostokąta lub elipsy zadać jeden punkt docelowy, należy wpisać 
 # **Marker:**
 
 Demonstracja:
+
 ![](https://media.discordapp.net/attachments/634479654245236736/846313956900339722/190360375_2532857213690333_2518513969296475085_n.png)
+
+Wyprowadzenie kątów:
+
+![wyprowadzenie1](https://media.discordapp.net/attachments/634479654245236736/846323432852422656/DSC_2215.JPG?width=1202&height=676)
+
+![wyprowadzenie2](https://media.discordapp.net/attachments/634479654245236736/846323455905234944/DSC_2214.JPG?width=1202&height=676)
