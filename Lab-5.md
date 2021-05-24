@@ -35,3 +35,8 @@ Po uruchomieniu systemu można sterować końcówką układu w kolejnej karcie t
 Aby zamiast prostokąta lub elipsy zadać jeden punkt docelowy, należy wpisać komendę:
 
 `ros2 service call /oint_control_srv lab5_srv/srv/OintControlSrv "{xx: _, yy: _, zz: _, time: _, meth: _}"`, gdzie pod __ należy podstawić wybrane wartości
+
+# **Marker:**
+
+Demonstracja:
+![](https://media.discordapp.net/attachments/634479654245236736/846313956900339722/190360375_2532857213690333_2518513969296475085_n.png)
