@@ -24,7 +24,10 @@ Uruchamiamy RViz-a poprzez komendę:
 `ros2 launch lab5 rviz_launch.py`
 
 Następnie należy uruchomić komendy z węzłem ikin oraz oint, używając komendy:
-* `ros2 launch lab5 ikin_oint_launch.py`
+`ros2 launch lab5 ikin_oint_launch.py`
 
 Po uruchomieniu systemu można sterować końcówką układu w kolejnej karcie terminala za pomocą następującej komendy:
-* `ros2 run lab5 ocmd`, po wpisaniu której można system czeka na parametry prostokąta lub elipsy
+`ros2 run lab5 ocmd`, po wpisaniu której można system czeka na parametry prostokąta lub elipsy
+
+Aby zamiast prostokąta lub elipsy zadać jeden punkt docelowy, należy wpisać komendę:
+`ros2 service call /oint_control_srv lab5_srv/srv/OintControlSrv "{xx: _._, yy: _._, zz: _._, time: _._, meth: ______}"`, gdzie pod __ należy podstawić wybrane wartości
